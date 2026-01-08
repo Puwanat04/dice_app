@@ -14,12 +14,12 @@ class MainApp extends StatefulWidget {
 
 class _MainAppState extends State<MainApp> {
   int diceNumber = 1;
-  var activateDice = 'assets/dice-1.png';
+  var activateDice = 'asset/dice-1.png';
 
   void rollDice() {
     setState(() {
       diceNumber = Random().nextInt(6) + 1;
-      activateDice = 'assets/dice-$diceNumber.png';
+      activateDice = 'asset/dice-$diceNumber.png';
       print(activateDice);
     });
   }
@@ -43,6 +43,7 @@ class _MainAppState extends State<MainApp> {
             children: [
               // 1. เพิ่ม Widget แสดงรูปภาพ
               Image.asset(
+                
                 activateDice,
                 width: 200,
               ),
